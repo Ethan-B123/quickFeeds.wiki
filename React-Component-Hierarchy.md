@@ -43,7 +43,7 @@
 
 ## FeedShow
   * Route: `/main/feed/:feedId`
-  * Components: `FeedShowContainer` + `FeedShowShow` + `ArticleIndexItem`
+  * Components: `FeedShowContainer` + `FeedShow` + `ArticleIndexItem`
     * State: `feeds`, `articles`
 
 ## CollectionShow
