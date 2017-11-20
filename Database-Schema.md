@@ -13,7 +13,7 @@ updated_at|datetime|not null
 column name|data type|details
 ---|---|---
 id|integer|not null, primary key
-user_id|integer|not null, foregin key
+user_id|integer|not null, foregin key, indexed
 name|string|not null
 * `user_id` references `users`
 
@@ -37,8 +37,8 @@ publish_date|datetime|not null
 column name|data type|details
 ---|---|---
 id|integer|not null, primary key
-user_id|integer|not null, foregin key
-article_id|integer|not null, foregin key
+user_id|integer|not null, foregin key, indexed
+article_id|integer|not null, foregin key, indexed
 * `user_id` references `users`
 * `article_id` references `articles`
 
@@ -46,7 +46,7 @@ article_id|integer|not null, foregin key
 column name|data type|details
 ---|---|---
 id|integer|not null, primary key
-collection_id|integer|not null, foregin key
-feed_id|integer|not null, foregin key
+collection_id|integer|not null, foregin key, indexed
+feed_id|integer|not null, foregin key, indexed
 * `collection_id` references `collections`
 * `feed_id` references `feeds`
