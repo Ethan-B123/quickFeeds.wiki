@@ -54,14 +54,6 @@
         name: "Sports",
         feeds: [ 2, 5, 35, 63, 72 ]
       }
-    },
-    user: {
-      15: {
-        id: 15,
-        username: "jill",
-        collections: [ 1, 8, 15, 32 ],
-        img_url: "http://www.google.com/some_pic.jpg"
-      }
     }
   },
   ui: {
