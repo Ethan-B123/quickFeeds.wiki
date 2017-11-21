@@ -20,6 +20,11 @@
 * `GET /api/feeds/` - returns feeds
 * `GET /api/feeds/:id` - returns articles in feed
 
+## Reads
+* `POST /api/reads` - create new read
+* `GET /api/reads/` - returns reads
+* `GET /api/reads/:id` - returns articles in read
+
 ## Articles
 * `GET /api/articles` - returns relevant articles (filtered by data/params)
 * `GET /api/articles/:id` - returns article
@@ -33,7 +38,7 @@
 * `/login`
 * `/signup`
 * `/main`
-* `/main/addContent` - new feed form
-* `/main/feeds` - show all feeds
+* `/addContent` - new feed form
+* `/feeds` - show all feeds
 * `/main/feed/:feedId` - show all articles from selected feed
 * `/main/Collection/:collectionId` - show all articles from selected collection
