@@ -30,7 +30,7 @@ column name|data type|details
 ---|---|---
 id|integer|not null, primary key
 title|string|not null
-url|string|not null
+url|string|not null, indexed, unique
 description|text|not null
 image|string|not null
 publish_date|datetime|not null
