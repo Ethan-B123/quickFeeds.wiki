@@ -9,7 +9,7 @@
 ***
 
 # Dashboard Page
-![](https://i.imgur.com/84OYpWh.png)
+![](https://i.imgur.com/QAAR4Ad.png)
 ***
 
 # Article Show Page
