@@ -37,8 +37,9 @@
 ## Frontend Routes
 * `/login`
 * `/signup`
-* `/main`
-* `/addContent` - new feed form
+* `/addFeed` - new feed form
 * `/feeds` - show all feeds
-* `/main/feed/:feedId` - show all articles from selected feed
-* `/main/Collection/:collectionId` - show all articles from selected collection
+* `/reads` - show all saved reads
+* `/feed/:feedId` - show all articles from selected feed
+* `/read/:readId` - show all articles from selected feed
+* `/Collection/:collectionId` - show all articles from selected collection
