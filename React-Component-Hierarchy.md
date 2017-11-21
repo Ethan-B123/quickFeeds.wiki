@@ -9,11 +9,6 @@
     * `Login`
     * `MainContent`
 
-## NavBar
-  * Route: `/`
-  * Components: `SessionButtonsContainer` + `SessionButtons`
-    * State: `session`
-
 ## SignUp
   * Route: `/signup`
   * Components: `SessionFormContainer` + `SessionForm`
@@ -25,28 +20,41 @@
     * State: `session`
 
 
-**Note:** All other components are rendered inside of `MainContent`
-
 ## SideNav
-  * Route: `/main`
-  * Components: `UserCollectionIndexContainer` + `UserCollectionIndex`
-    * State: `users`, `collections`, `feeds`
+  * Route: `/`
+  * Redirects to: `/feeds`
+  * Components: 
+    * `AddFeedButton`
+    * `UserCollectionIndexContainer` + `UserCollectionIndex`
+      * State: `collections`, `feeds`
+      * Components: `UserCollectionIndexItem`
 
-## AddContentForm
-  * Route: `/main/addContent`
-  * Components: `AddContentFormContainer` + `AddContentForm`
 
-## FeedIndex
-  * Route: `/main/feeds`
-  * Components: `FeedIndexContainer` + `FeedIndex` + `FeedIndexItem`
+## TopNav
+  * Route: `/`
+    * Components:
+      * `SearchBarContainer` + `SearchBar`
+        * State: `feeds`, `articles`, `reads`
+      * `SessionButtonsContainer` + `SessionButtons`
+
+## AddFeedForm
+  * Route: `/addFeed`
+  * Components: `AddFeedFormContainer` + `AddFeedForm`
     * State: `feeds`
 
+## FeedIndex
+  * Route: `/feeds`
+  * Components:
+    * `FeedIndexContainer` + `FeedIndex`
+    * `FeedIndexItem`
+      * State: `feeds`
+
 ## FeedShow
-  * Route: `/main/feed/:feedId`
+  * Route: `/feed/:feedId`
   * Components: `FeedShowContainer` + `FeedShow` + `ArticleIndexItem`
     * State: `feeds`, `articles`
 
 ## CollectionShow
-  * Route: `/main/Collection/:collectionId`
+  * Route: `/Collection/:collectionId`
   * Components: `CollectionShowContainer` + `CollectionShow` + `ArticleIndexItem`
     * State: `collections[:id]`, `feeds`, `articles`
