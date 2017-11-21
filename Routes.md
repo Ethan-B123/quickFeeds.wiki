@@ -21,7 +21,7 @@
 * `GET /api/feeds/:id` - returns articles in feed
 
 ## Articles
-* `GET /api/articles` - returns relevant chirps (filtered by data/params)
+* `GET /api/articles` - returns relevant articles (filtered by data/params)
 * `GET /api/articles/:id` - returns article
 
 ## Collections
