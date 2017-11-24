@@ -43,6 +43,10 @@
         title: "reddit: the front page of the internet",
         image: null
     },
+    feedArticles: {
+      3: [1, 2],
+      5: [3]
+    },
     reads: [1, 8, 9, 15, 32],
     collections: {
       1: {
