@@ -66,6 +66,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    feed: ["Invalid feed url"]
   },
   session: {
     currentUser: {
