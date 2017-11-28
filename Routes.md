@@ -31,7 +31,7 @@
 
 ## Collections
 * `POST /api/collections` - create new collection
-* `PATCH /api/collections` - edit a collection
+* `PATCH /api/collections/:id` - edit a collection
 * `GET /api/collections/:id` - return a collection
 
 ## Frontend Routes
