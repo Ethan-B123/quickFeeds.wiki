@@ -33,6 +33,11 @@
 * `POST /api/collections` - create new collection
 * `PATCH /api/collections/:id` - edit a collection
 * `GET /api/collections/:id` - return a collection
+* `DELETE /api/collections/:id` - destroy a collection
+
+## Collection_feeds
+* `POST /api/collections/:collection_id/collection_feeds` - create new collection_feed
+* `DELETE /api/collection_feeds/:id` - destroy a collection_feed
 
 ## Frontend Routes
 * `/login`
