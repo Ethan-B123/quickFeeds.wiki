@@ -30,6 +30,7 @@
 * `GET /api/articles/:id` - returns article
 
 ## Collections
+* `GET /api/collections` - return all collections belonging to current_user
 * `POST /api/collections` - create new collection
 * `PATCH /api/collections/:id` - edit a collection
 * `GET /api/collections/:id` - return a collection
